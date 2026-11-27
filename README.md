@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shivha Shakthiy
 
-### 🎓 CS student at IIIT Kottayam · 🛠️ I build backend systems · 🤖 I use ML when the problem calls for it
+### CS student at IIIT Kottayam · I build backend systems · I use ML when the problem calls for it
 
 🧬➡️💻 I started in biology and switched to CS because I wanted to build things, not just study them.
 

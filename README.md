@@ -4,6 +4,8 @@
 Open to software engineering internships and full-time roles.
 
 I care about the parts of software that decide whether it holds up: authentication, data boundaries, background jobs, and what happens when something runs twice. I also do applied ML research.
+
+
 [Portfolio](https://tp-shivha-shakthiy.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/t-p-shivha-shakthiy-801723346/) · [Email](mailto:tpshivhashakthiyy@gmail.com)
 
 ## Projects

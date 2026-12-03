@@ -1,94 +1,72 @@
-# 👋 Hi, I'm Shivha Shakthiy
+# Shivha Shakthiy
 
-### CS student at IIIT Kottayam · I build backend systems · I use ML when the problem calls for it
+**Backend engineer and CS student (AI & Data Science) at IIIT Kottayam.**
+Open to software engineering internships and full-time roles.
 
-🧬➡️💻 I started in biology and switched to CS because I wanted to build things, not just study them.
+I care about the parts of software that decide whether it holds up: authentication, data boundaries, background jobs, and what happens when something runs twice. I also do applied ML research.
+[Portfolio](https://tp-shivha-shakthiy.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/t-p-shivha-shakthiy-801723346/) · [Email](mailto:tpshivhashakthiyy@gmail.com)
 
-I care most about the parts of software that decide whether it actually holds up: authentication, data boundaries, APIs, background jobs, and what happens when something runs twice.
+## Projects
 
-I also work on applied ML and computer vision through research at IIIT Kottayam and NIT Trichy.
+### [TRACE](https://github.com/tp-shivha-shakthiy/Trace)
+*Solo project, in active development*
 
-🎧 Outside of code, I listen to a lot of music. 💃 And I dance.
+Syncs a developer's GitHub activity into PostgreSQL and serves it as a structured profile.
 
----
+- Re-running a sync never duplicates data: writes are PostgreSQL upserts backed by unique constraints
+- GitHub OAuth with server-side sessions; private repository data is visible only to its owner
+- Syncs run in a background worker, with each job's status tracked in the database
+- 100+ automated tests, run in CI against a real PostgreSQL instance with the GitHub API mocked
 
-## 🛠️ Software
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `React` `TypeScript` `Docker`
 
-### 🔎 [TRACE](https://github.com/tp-shivha-shakthiy/TRACE)
-Turns GitHub activity into a structured developer profile.
+### [NeuroBridge](https://github.com/Civora-Forge/NeuroBridge) · [Live](https://neuro-bridge-olive.vercel.app)
+*Adaptive engine architect, team of 4 · Runner-up, Girlathon 4.0
 
-* GitHub OAuth with owner-scoped private data alongside public profiles
-* Asynchronous synchronization designed to be safely re-run
-* PostgreSQL persistence behind a FastAPI REST API
-* Public developer profiles without exposing private improvement data
-* Tested end-to-end against real GitHub and a deterministic mock
+My part: designed and built the adaptive engine, and led the autism and anxiety modules · Runner-up, Girlathon 4.0*
 
-`FastAPI` `PostgreSQL` `SQLAlchemy` `React` `TypeScript`
+A support platform for neurodivergent users that adapts to their current state, not only their diagnosis.
 
-### 🛡️ [Vanta AI](https://github.com/tp-shivha-shakthiy/VantaAI)
-A women's safety platform. 🏆 Runner-up, Girlathon 2025
+- **My part:** designed and built the adaptive engine, and led the autism and anxiety modules
+- The engine models user state, ranks interventions, resolves conflicts between them, and passes each decision through a safety gate
 
-* Conversational assistant
-* Legal complaint generator
-* Takedown tools
-* NGO directory
-* Phi-3 running locally through Ollama with SSE-based streaming
+`JavaScript` `React` `Supabase`
 
-`React` `Node.js` `Express` `Supabase` `Ollama`
+### [Vanta AI](https://github.com/tp-shivha-shakthiy/VantaAI) · [Live](https://vanta-ai-eight-eight.vercel.app)
+*Backend engineer, team of 3 · Runner-up, Girlathon 2025*
 
-### 🧠 [NeuroBridge](https://github.com/Civora-Forge/NeuroBridge)
-A neuro-inclusive platform that adapts to what a user needs in the moment. 🏆 Runner-up, Girlathon 4.0
+A web app that helps people respond to image-based abuse.
 
-* Built the adaptive layer: user state, context-aware reasoning, and intervention ranking
-* Role-based experiences for users, guardians, and support staff
-* Adaptive task-switching and intervention flows
+- **My part:** the chatbot backend and its deployment, plus work on the takedown and legal-rights pages
+- Streams responses from a local Phi-3 model over SSE; the hosted demo uses prewritten answers instead
 
-`React` `TypeScript` `Supabase`
+`Node.js` `Express` `React` `Ollama`
 
----
+## Research
 
-## 🔬 Research
+### [Network intrusion detection](https://github.com/tp-shivha-shakthiy/Intrusion-Detection-System)
+*Student Researcher, IIIT Kottayam · 2026–present · Dr. Balasubramanian P.*
 
-### 🏛️ IIIT Kottayam · Student Researcher (2026–Present)
-*Under Dr. Balasubramanian P.*
+**First-author paper accepted for oral presentation at ICTCS 2026 (Springer LNNS):** "A novel intrusion detection framework with Hybrid Feature Engineering and Class Imbalance Techniques"
 
-🛡️ [Network intrusion detection](https://github.com/tp-shivha-shakthiy/Intrusion-Detection-System) on UNSW-NB15: 2.54M records, 10 traffic classes.
+- Compared classical and deep learning models on UNSW-NB15: 2.54M records, 10 traffic classes
+- Found data leakage in my own pipeline, rebuilt the preprocessing to run inside each fold, and replaced the inflated results
+- Best results on the held-out test set: 98.70% binary accuracy and 0.50 macro F1 across all 10 classes (from different models). Rare attack types remain the hard part.
 
-* Benchmarked 7 configurations across XGBoost, DNN, 1D-CNN, and LSTM variants
-* Ablations over feature selection and imbalance handling
-* MiniBatchKMeans + SMOTE fallback for extreme-minority attack classes
-* Bi-LSTM reached 99.04% binary accuracy and 0.9792 weighted F1
+`PyTorch` `scikit-learn` `XGBoost`
 
-`PyTorch` `XGBoost` `scikit-learn` `imbalanced-learn`
+### [Visible-infrared person re-identification](https://github.com/tp-shivha-shakthiy/sthf-vi-reid)
+*Research Intern, NIT Tiruchirappalli · May–Jul 2026 · Dr. Brindha M.*
 
-### 🏛️ NIT Trichy · Research Intern (2026–Present)
-*Under Dr. Brindha M.*
+A PyTorch reproduction and extension of a published method for matching people across visible and infrared video, built with one teammate.
 
-👁️ [Visible-infrared person re-identification](https://github.com/tp-shivha-shakthiy/sthf-vi-reid): matching the same person across visible and infrared video.
+- Designed the core frequency-filtering modules, including an adaptive version that learns which frequencies to keep
+- The code and evaluation pipeline are in place; full-length training and final results are pending
 
-* Video-based cross-modality pipeline
-* Evaluated with mAP and Rank-1
+`PyTorch` `Computer Vision`
 
-`PyTorch` `ResNet-50` `Computer Vision`
+## Also
 
----
+Google Student Ambassador (2026) · Top 10, She Builds Tech 2.0, Kerala Startup Mission (2025)
 
-## 🌟 Also
-
-* Google Student Ambassador (2026)
-* GSSoC 2026 contributor
-* Top 10, She Builds Tech 2.0 (KSUM)
-* Research Core, Enigma AI/ML Club
-* Google DeepMind Hackathon participant
-
-## 🧰 Stack
-
-**Languages:** Python, C++, C, JavaScript, TypeScript<br>
-**Backend & DB:** FastAPI, Node.js, PostgreSQL, MySQL, Supabase, SQLAlchemy<br>
-**Frontend:** React, Vite, Tailwind CSS<br>
-**ML/AI:** PyTorch, XGBoost, scikit-learn, OpenCV, imbalanced-learn<br>
-**Tools:** Git, Docker, Linux
-
-## 📫 Say hi
-
-🌐 [Portfolio](https://tp-shivha-shakthiy.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/t-p-shivha-shakthiy-801723346/) · 📧 [Email](mailto:tpshivhashakthiyy@gmail.com)
+I started in biology and switched to CS because I wanted to build things, not just study them. Away from the keyboard, I dance.

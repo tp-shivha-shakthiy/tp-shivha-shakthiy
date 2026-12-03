@@ -23,7 +23,7 @@ Syncs a developer's GitHub activity into PostgreSQL and serves it as a structure
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `React` `TypeScript` `Docker`
 
 ### [NeuroBridge](https://github.com/Civora-Forge/NeuroBridge) · [Live](https://neuro-bridge-olive.vercel.app)
-Adaptive engine architect, team of 4 · Runner-up, Girlathon 4.0
+*Adaptive engine architect, team of 4 · Runner-up, Girlathon 4.0*
 
 My part: designed and built the adaptive engine, and led the autism and anxiety modules · Runner-up, Girlathon 4.0*
 
